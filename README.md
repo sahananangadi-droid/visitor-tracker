@@ -55,7 +55,7 @@ visitor-tracker/
 5. Open **http://localhost:3000** in your browser and allow camera access.
 
 ## 📸 Screenshot
-(Screenshot coming soon)
+![Visitor Tracker screenshot](visitor.png)
 
 ## ⚠️ Notes
 - This app needs a Node.js server, so it cannot run on GitHub Pages.
